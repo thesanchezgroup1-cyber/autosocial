@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Privacy Policy – AutoSocial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p>Last updated: September 2025</p>
+
+<p>
+AutoSocial respects your privacy. We only collect data necessary to provide
+our social media scheduling services.
+</p>
+
+<p>
+When you connect a Facebook Page, we access Page information only with your
+permission and never post without your action.
+</p>
+
+<p>
+We do not sell or share user data with third parties.
+</p>
+
+<p>
+Contact: support@autosocial.app
+</p>
+
+</body>
+</html>

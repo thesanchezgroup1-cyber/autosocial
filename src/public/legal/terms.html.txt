@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Terms of Service – AutoSocial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Terms of Service</h1>
+<p>Last updated: September 2025</p>
+
+<p>
+By using AutoSocial, you agree to use the service responsibly and in compliance
+with Facebook and Meta platform policies.
+</p>
+
+<p>
+AutoSocial provides post drafting and scheduling tools. Publishing to Facebook
+may be limited until Meta approval is granted.
+</p>
+
+<p>
+We may update these terms at any time.
+</p>
+
+</body>
+</html>
